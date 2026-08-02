@@ -1,6 +1,6 @@
 name: flutter_phosphor_icons
 description: Phosphor is a flexible icon family for interfaces, diagrams, presentations — whatever, really.
-version: 0.0.1+6
+version: 2.0.0
 homepage: https://github.com/afkcodes/flutter_phosphor_icons
 
 environment:

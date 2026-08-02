@@ -1,3 +1,7 @@
+## [2.0.0] - 28/12/2022
+
+> Updated to Phosphor Icons 2.0
+
 ## [0.0.1+4] - 16/2/2021
 
 > Nullsafety

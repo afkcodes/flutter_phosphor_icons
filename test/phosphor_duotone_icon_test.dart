@@ -38,10 +38,10 @@ void main() {
   testWidgets('combines with the opacity of the icon theme', (tester) async {
     await pump(tester, const PhosphorDuotoneIcon(heart), opacity: 0.5);
 
-    expect(colorOf(tester, heart.foreground),
-        isSameColorAs(red.withAlpha(128), threshold: 0.01));
-    expect(colorOf(tester, heart.background!),
-        isSameColorAs(red.withAlpha(26), threshold: 0.01));
+    expect(
+        colorOf(tester, heart.foreground), isSameColorAs(red.withAlpha(128)));
+    expect(
+        colorOf(tester, heart.background!), isSameColorAs(red.withAlpha(26)));
   });
 
   testWidgets('uses the given size and colours', (tester) async {

@@ -1,3 +1,7 @@
+## 2.1.1
+
+- Fixed the README images on pub.dev and added a screenshot of all six weights.
+
 ## 2.1.0
 
 - Updated to Phosphor 2.1.2, which adds 483 icon names. (#7)

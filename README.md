@@ -1,4 +1,4 @@
-<img src="https://github.com/afkcodes/flutter_phosphor_icons/blob/master/meta/phosphor-mark-tight-yellow.png" width="128" align="right" />
+<img src="https://raw.githubusercontent.com/afkcodes/flutter_phosphor_icons/master/meta/phosphor-mark-tight-yellow.png" width="128" align="right" />
 
 # Flutter Phosphor Icons
 
@@ -91,7 +91,7 @@ The generator merges the weights into one font, so that Flutter can leave unused
 
 ## Screenshot
 
-![Screenshot](https://github.com/afkcodes/flutter_phosphor_icons/blob/master/meta/screen.png)
+![Ten icons in each of the six weights](https://raw.githubusercontent.com/afkcodes/flutter_phosphor_icons/master/meta/screen.png)
 
 ## Support Me
 
